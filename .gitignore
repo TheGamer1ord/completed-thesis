@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/
+datasets/**
+!datasets/SOURCES.md
+stroke_model/
